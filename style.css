@@ -1,0 +1,46 @@
+.container {
+    background-color: rgb(113, 113, 113);
+    width: 600px;
+    height: 600px;
+    margin: auto;
+    margin-top: 65px;
+    display: flex;
+    flex-direction: column;
+    border: 20px solid brown;
+}
+
+.row {
+    flex-basis: 6px;
+    flex-grow: 1;
+}
+
+.square {
+    flex-basis: 6px;
+    flex-grow: 1;
+    background-color: rgba(255, 255, 255, 0.844);
+    border: 1px solid rgba(0, 0, 0, 0.426);
+    transition: transform 0.3s ease-in-out; /* Smooth transition over 0.3 seconds */
+
+}
+
+body {
+    background-color: grey;
+    margin: 0;
+}
+
+button {
+    margin: -20px 0 0 50px;
+    padding: 15px;
+    font-size: 20px;
+    color: white;
+    border-width: 0;
+    background-color: rgb(225, 134, 36);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(168, 100, 27);
+}
+
+/* min height and width 6px */
